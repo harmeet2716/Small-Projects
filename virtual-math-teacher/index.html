@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Maths Teacher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>I'm Your Virtual Math Teacher</h1>
+
+    <div class="upload">
+        <div class="inner-upload-image">
+            <input type="file" accept="image/*" hidden>
+            <img src="" alt="Uploaded Image" id="image">
+            <img src="plus.svg" alt="Upload Icon" id="icon">
+            <span>Upload Image</span>
+        </div>
+        <button>Answer</button>
+    </div>
+
+    <img src="loading.gif" alt="Loading" id="loading" width="50px" >
+
+    <div class="output" style="display: none;">
+        <pre id="text"></pre>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

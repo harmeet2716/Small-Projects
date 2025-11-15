@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai Chat Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+<div class="ai-chat-box">
+    <div class="row">
+        <select ></select>
+    </div>
+    <button id="muteBtn"><img src="mute.svg" alt=""></button>
+    <!-- <img src="ai.png" alt="" id="aiImage" width="10%">
+    <div class="ai-chat-area">
+   Hello ! How Can I Help you Today?
+    </div> -->
+   
+</div>
+    </div>
+    <div class="prompt-area">
+<input type="text" id="prompt" placeholder="Ask anything">
+<button id="image"><img src="img.svg" alt="">
+<input type="file" accept="images/*" hidden></button>
+<button id="submit"><img src="submit.svg" alt=""></button>
+ 
+    </div>
+
+   
+
+  <script src="script.js"></script>  
+
+  <script type="module">
+    // Import the functions you need from the SDKs you need
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.4.0/firebase-analytics.js";
+    // TODO: Add SDKs for Firebase products that you want to use
+    // https://firebase.google.com/docs/web/setup#available-libraries
+  
+    // Your web app's Firebase configuration
+    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+    const firebaseConfig = {
+      apiKey: "AIzaSyCH-QetMtOMi0-T0pcn424MKn-ckQtYR2M",
+      authDomain: "chatbot-ba1e2.firebaseapp.com",
+      projectId: "chatbot-ba1e2",
+      storageBucket: "chatbot-ba1e2.firebasestorage.app",
+      messagingSenderId: "218303967653",
+      appId: "1:218303967653:web:7e67884bdd286b27f1384c",
+      measurementId: "G-BXDEQVPDGK"
+    };
+  
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
+</body>
+</html>

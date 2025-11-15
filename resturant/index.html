@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="heading">Cicago</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <img src="piza.png"  height="250px" width="300px" >
+            
+        </nav>
+    </header>
+   
+
+    <section id="menu">
+        <h2>Menu</h2>
+        <div class="dish">
+            <h3>Dish Name</h3>
+            <p>Description of the dish</p>
+            <p>$Price</p>
+            <button>Add to Cart</button>
+        </div>
+        <!-- Repeat similar blocks for other dishes -->
+    </section>
+
+    <section id="reservations">
+        <h2>Make a Reservation</h2>
+        <form id="reservationForm">
+            <input type="text" placeholder="Name" required>
+            <input type="date" required>
+            <input type="time" required>
+            <button type="submit">Reserve</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Address, Phone, Email</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Restaurant Name</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
